@@ -19,3 +19,5 @@ docker-compose down
 ```
 
 Los datos persistentes se montan en la carpeta `./data` del proyecto.
+
+Hasta luego
