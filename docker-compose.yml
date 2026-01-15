@@ -1,0 +1,12 @@
+services:
+  ubuntu:
+    image: ubuntu:22.04
+    container_name: ubuntu_container
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
+    volumes:
+      - ./data:/data
+    working_dir: /root
+    command: bash
+
